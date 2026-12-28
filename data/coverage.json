@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:17:12.867Z",
+  "generated": "2026-12-28T12:35:54.142Z",
   "registry": {
     "systems": 392
   },
@@ -41,20 +41,10 @@
     {
       "id": "component-gallery",
       "name": "Component Gallery",
-      "total": 95,
-      "covered": 90,
-      "missing": 5,
+      "total": 91,
+      "covered": 88,
+      "missing": 3,
       "missingEntries": [
-        {
-          "org": "Reach",
-          "name": "Reach UI",
-          "npm": null
-        },
-        {
-          "org": "Ruter",
-          "name": "Ruter Components",
-          "npm": null
-        },
         {
           "org": "Brighton",
           "name": "Brighton &#38; Hove City Council Website pattern library",
@@ -220,11 +210,11 @@
     }
   ],
   "union": {
-    "organisations": 354,
+    "organisations": 352,
     "covered": 326,
-    "missing": 28,
+    "missing": 26,
     "reachableViaNpm": 0,
-    "reachableViaRepo": 2,
+    "reachableViaRepo": 1,
     "entries": [
       {
         "org": "Aalto",
@@ -3028,20 +3018,15 @@
         ]
       },
       {
-        "org": "Sainsbury",
-        "covered": "sainsbury",
+        "org": "Skandinaviska Enskilda Banken",
+        "covered": "seb",
         "npm": null,
         "repo": null,
         "systems": [
           {
-            "name": "Sainsbury's Design System",
+            "name": "Green Design System",
             "source": "Component Gallery",
             "sourceId": "component-gallery"
-          },
-          {
-            "name": "Luna",
-            "source": "Design Systems Gallery (Jad Limcaco)",
-            "sourceId": "gallery"
           }
         ]
       },
@@ -3255,19 +3240,6 @@
         ]
       },
       {
-        "org": "Reach",
-        "covered": null,
-        "npm": null,
-        "repo": "https://github.com/reach/reach-ui",
-        "systems": [
-          {
-            "name": "Reach UI",
-            "source": "Component Gallery",
-            "sourceId": "component-gallery"
-          }
-        ]
-      },
-      {
         "org": "Wise",
         "covered": "wise",
         "npm": null,
@@ -3431,29 +3403,6 @@
         ]
       },
       {
-        "org": "Kiwi.com",
-        "covered": "orbit",
-        "npm": "@kiwicom/orbit-design-tokens",
-        "repo": "https://github.com/kiwicom/orbit",
-        "systems": [
-          {
-            "name": "Orbit",
-            "source": "Component Gallery",
-            "sourceId": "component-gallery"
-          },
-          {
-            "name": "Orbit",
-            "source": "Design Systems Gallery (Jad Limcaco)",
-            "sourceId": "gallery"
-          },
-          {
-            "name": "Orbit",
-            "source": "designsystems.surf",
-            "sourceId": "surf"
-          }
-        ]
-      },
-      {
         "org": "W3C",
         "covered": "w3c",
         "npm": null,
@@ -3612,19 +3561,6 @@
         ]
       },
       {
-        "org": "Ruter",
-        "covered": null,
-        "npm": null,
-        "repo": null,
-        "systems": [
-          {
-            "name": "Ruter Components",
-            "source": "Component Gallery",
-            "sourceId": "component-gallery"
-          }
-        ]
-      },
-      {
         "org": "Thumbtack",
         "covered": "thumbtack",
         "npm": null,
@@ -3644,19 +3580,6 @@
             "name": "Thumbprint",
             "source": "designsystems.surf",
             "sourceId": "surf"
-          }
-        ]
-      },
-      {
-        "org": "Skandinaviska Enskilda Banken",
-        "covered": "seb",
-        "npm": null,
-        "repo": null,
-        "systems": [
-          {
-            "name": "SEB Design Library",
-            "source": "Component Gallery",
-            "sourceId": "component-gallery"
           }
         ]
       },
@@ -4135,6 +4058,19 @@
         ]
       },
       {
+        "org": "Sainsbury’s",
+        "covered": "sainsbury",
+        "npm": null,
+        "repo": null,
+        "systems": [
+          {
+            "name": "Luna",
+            "source": "Design Systems Gallery (Jad Limcaco)",
+            "sourceId": "gallery"
+          }
+        ]
+      },
+      {
         "org": "Mapbox",
         "covered": "mapbox",
         "npm": null,
@@ -4196,6 +4132,24 @@
             "name": "OPattern",
             "source": "Design Systems Gallery (Jad Limcaco)",
             "sourceId": "gallery"
+          }
+        ]
+      },
+      {
+        "org": "Kiwi.com",
+        "covered": "orbit",
+        "npm": "@kiwicom/orbit-design-tokens",
+        "repo": null,
+        "systems": [
+          {
+            "name": "Orbit",
+            "source": "Design Systems Gallery (Jad Limcaco)",
+            "sourceId": "gallery"
+          },
+          {
+            "name": "Orbit",
+            "source": "designsystems.surf",
+            "sourceId": "surf"
           }
         ]
       },
